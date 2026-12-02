@@ -16,7 +16,7 @@
 						{
 							"label": "Brightness",
 							"type": "range",
-							"options": [0, 108],
+							"options": [0, 230],
 							"content": ["id_qmk_rgb_matrix_brightness", 3, 1]
 						},
 						{
@@ -96,7 +96,7 @@
 							"showIf": "{id_qmk_rgblight_effect} != 0",
 							"label": "Brightness",
 							"type": "range",
-							"options": [0, 108],
+							"options": [0, 230],
 							"content": ["id_qmk_rgblight_brightness", 2, 1]
 						},
 						{
@@ -137,7 +137,7 @@
 							"showIf": "{id_qmk_audio_effect} != 0",
 							"label": "Brightness",
 							"type": "range",
-							"options": [0, 162],
+							"options": [0, 230],
 							"content": ["id_qmk_audio_brightness", 4, 1]
 						},
 						{
